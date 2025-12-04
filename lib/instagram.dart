@@ -29,7 +29,7 @@ class Instagram extends StatelessWidget {
                   SizedBox(width: 25),
                   Text("rina.palenkova", style: Theme.of(context).textTheme.titleSmall),
                   SizedBox(width: 25),
-                  Text("Fallow me", style: TextStyleOf.myTextwithcolor),
+                  Text("Follow me", style: TextStyleOf.myTextwithcolor),
                 ],
               ),
               Row(
